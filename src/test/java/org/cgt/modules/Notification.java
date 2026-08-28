@@ -1,7 +1,9 @@
 package org.cgt.modules;
 
 public class Notification {
-    private void demo() {
+   public static void main(String[] args) {
+	
+System.out.println("Git Project");
 	
 
    }
